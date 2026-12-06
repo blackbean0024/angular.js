@@ -41,7 +41,7 @@
     "rewire": "1.1.3",
     "promises-aplus-tests": "~1.3.2",
     "semver": "~2.1.0",
-    "lodash": "~2.1.0",
+    "lodash": "~4.18.1",
     "browserstacktunnel-wrapper": "~1.1.1",
     "jasmine-reporters": "~0.2.1",
     "gulp": "~3.4.0",
